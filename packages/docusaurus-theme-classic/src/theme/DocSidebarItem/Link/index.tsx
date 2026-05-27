@@ -18,7 +18,7 @@ import styles from './styles.module.css';
 
 function LinkLabel({label}: {label: string}) {
   return (
-    <span title={label} className={styles.linkLabel}>
+    <span className={styles.linkLabel}>
       {label}
     </span>
   );
